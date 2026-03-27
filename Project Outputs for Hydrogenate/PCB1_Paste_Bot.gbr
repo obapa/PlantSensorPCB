@@ -1,0 +1,24 @@
+%TF.GenerationSoftware,Altium Limited,Altium Designer,22.1.2 (22)*%
+G04 Layer_Color=128*
+%FSLAX26Y26*%
+%MOIN*%
+%TF.SameCoordinates,C4343585-C1FF-4CFF-8A2C-F31762EBD6DB*%
+%TF.FilePolarity,Positive*%
+%TF.FileFunction,Paste,Bot*%
+%TF.Part,Single*%
+G01*
+G75*
+%TA.AperFunction,SMDPad,CuDef*%
+%ADD35R,0.060000X0.201000*%
+%TA.AperFunction,SMDPad,SMDef*%
+%ADD40C,0.200000*%
+D35*
+X-382000Y466000D02*
+D03*
+X510000D02*
+D03*
+D40*
+X63000D02*
+D03*
+%TF.MD5,3dd4c65785946284d24abacf8327befd*%
+M02*

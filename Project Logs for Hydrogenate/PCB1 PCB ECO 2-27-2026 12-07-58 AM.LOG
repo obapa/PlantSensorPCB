@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=+3VSWD Pin=U3-19
+Add Class Member: Failed to add class member : Component Hydrenate P1 Hydrenate!
+Added Member To Class: ClassName=Main Member=Component  3V
+Added Member To Class: ClassName=Main Member=Component U3 ESP32-H2-MINI-1-H2

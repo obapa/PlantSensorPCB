@@ -1,0 +1,24 @@
+Removed Pin From Net: NetName=+3VSWD Pin=PT1-1
+Removed Pin From Net: NetName=+3VSWD Pin=Q1-2
+Removed Pin From Net: NetName=+3VSWD Pin=Q2-1
+Removed Pin From Net: NetName=GND Pin=R8-1
+Removed Member From Class: ClassName=Main Member=PT1
+Removed Member From Class: ClassName=Main Member=Q2
+Removed Member From Class: ClassName=Main Member=R8
+Change component parameters: Designator = "R5" ("R5"); Footprint = "603 Res"; UniqueID = "\SNIESTTO" ("\SNIESTTO")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Distributor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3VSWD Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-2
+Added Pin To Net: NetName=NetQ1_2 Pin=R5-2
+Added Pin To Net: NetName=NetQ1_2 Pin=TP6-1
+Added Net: Name=NetQ1_2
+Added Pin To Net: NetName=NetU3_18 Pin=U3-18
+Added Net: Name=NetU3_18
+Add Class Member: Failed to add class member : Component HyroP_B Hydrenate!
+Added Member To Class: ClassName=Main Member=Component  3V
+Added Member To Class: ClassName=Main Member=Component U3 ESP32-H2-MINI-1-H2
